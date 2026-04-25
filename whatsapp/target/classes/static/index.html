@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WhatsApp Clone</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <div class="sidebar-header">WhatsApp</div>
+
+        <input class="search" placeholder="Search or start new chat">
+
+        <div class="chat-list">
+
+            <div class="chat-item active" onclick="selectContact(event, 'Bot')">
+                <img src="https://i.pravatar.cc/40">
+                <div>
+                    <div class="name">Bot</div>
+                    <div class="last">Online</div>
+                </div>
+            </div>
+
+            <div class="chat-item" onclick="selectContact(event, 'Alice')">
+                <img src="https://i.pravatar.cc/41">
+                <div>
+                    <div class="name">Alice</div>
+                    <div class="last">Hey there!</div>
+                </div>
+            </div>
+
+            <div class="chat-item" onclick="selectContact(event, 'Rahul')">
+                <img src="https://i.pravatar.cc/42">
+                <div>
+                    <div class="name">Rahul</div>
+                    <div class="last">Where are you?</div>
+                </div>
+            </div>
+
+            <div class="chat-item" onclick="selectContact(event, 'Sneha')">
+                <img src="https://i.pravatar.cc/43">
+                <div>
+                    <div class="name">Sneha</div>
+                    <div class="last">Call me</div>
+                </div>
+            </div>
+
+            <div class="chat-item" onclick="selectContact(event, 'Arjun')">
+                <img src="https://i.pravatar.cc/44">
+                <div>
+                    <div class="name">Arjun</div>
+                    <div class="last">Okay 👍</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CHAT AREA -->
+    <div class="chat">
+
+        <div class="chat-header" id="chatTitle">Bot</div>
+
+        <div id="chatBody" class="chat-body"></div>
+
+        <!-- typing -->
+        <div id="typing" class="typing hidden">typing...</div>
+
+        <div class="input-area">
+            <input id="messageInput" placeholder="Type a message">
+            <button onclick="sendMessage()">➤</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
